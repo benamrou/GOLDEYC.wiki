@@ -4,4 +4,4 @@ This repository is a Technical & Functional toolkit used for Symphony EYC GOLD A
 
 It consolidates the different development made in and outside the GOLD Supply Chain Management System.
 
-More information on Symphony EYC [EYC](www.synphonyretailsolutions.com)
+More information on [Symphony EYC](www.synphonyretailsolutions.com)
